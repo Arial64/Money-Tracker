@@ -1,0 +1,12 @@
+body {
+    margin: 0;
+    padding: 4vw;
+    box-sizing: border-box;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hidden{display: none !important;}

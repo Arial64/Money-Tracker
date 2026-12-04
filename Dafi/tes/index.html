@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Money</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="main" id="main">
+    <div class="dompet" id="dompet">
+      <!-- data uang pegangan -->
+      <span class="isidompet" id="isidompet">Rp0</span>
+    </div>
+    <button onclick="tampilkanInp()">+ Catat</button>
+    <div id="inp" class="hidden">
+      <input type="text" placeholder="Masukkan catatan...">
+    </div>
+    <div class="akun" id="akun">
+      <div class="akun-1" id="akun-1">
+        <!-- data total uang -->
+      </div>
+      <div class="akun-2" id="akun-2">
+        <!-- data uang digital -->
+      </div>
+      <div class="akun-3" id="akun-3">
+        <!-- data uang darurat -->
+      </div>
+    </div>
+  </div>
+  <div class="fitur" id="fitur">
+    <div class="fitur-1" id="fitur-1">
+      <!-- fitur wish list -->
+      <button class="Wish List" id="Wish List">Wish List</button>
+    </div>
+    <div class="fitur-2" id="fitur-2">
+      <!-- fitur riwayat transaksi -->
+      <button class="riwayat-transaksi" id="riwayat-transaksi1">Riwayat Transaksi</button>
+    </div>
+    <div class="fitur-3" id="fitur-3">
+      <!-- fitur catatan uang lengkap (uang dopet, digital, tabungan, dana darurat, simpanan rumah, dll) -->
+      <button class="neraca" id="neraca1">Neraca</button>
+    </div>
+  </div>
+  <div class="grafik" id="grafik1">
+    <div class="displayg" id="displayg1">
+      <!-- display grafik belum kepikiran -->
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
