@@ -13,8 +13,9 @@
       <span class="isidompet" id="isidompet">Rp0</span>
     </div>
     <button onclick="tampilkanInp()">+ Catat</button>
-    <div id="inp" class="hidden">
+    <form id="inp" class="hidden">
       <input id="name" type="text" placeholder="Masukkan catatan...">
+      <input id="harga" type="number" placeholder="Masukkan harga...">
       <div class="dropdown">
         <label for="from">From</label>
         <select name="from" id="from">
@@ -25,10 +26,13 @@
         <select name="to" id="to">
           <option value="t1">Want</option>
           <option value="t2">Need</option>
+          <option value="t3">Dompet</option>
+          <option value="t4">Digital</option>
         </select>
-        <button id="btnInput" onclick="inputData()">Input</button>
       </div>
-    </div>
+      <button id="btnInput" onclick="inputData()">Input</button>
+
+    </form>
     <div class="akun" id="akun">
       <div class="akun-1" id="akun-1">
         <!-- data total uang -->

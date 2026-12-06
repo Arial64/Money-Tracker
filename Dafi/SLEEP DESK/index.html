@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="desk">
+      <section class="clock-pane" aria-label="Jam Digital">
+      <time class="clock-time">12:00</time>
+      <span class="clock-period">AM</span>
+    </section>
+    <section class="widget-pane" aria-label="Widget">
+      <div class="calendar">
+        <p class="calendar-month">Desember 2026</p>
+        <div class="calendar-grid"></div>
+      </div>
+    </section>
+    <div class="timer">
+      <time class="timer-display">25:00</time>
+      <div class="timer-presets">
+        <button type="button" class="preset-btn" data-minutes="25">Fokus 25m</button>
+        <button type="button" class="preset-btn" data-minutes="5">Istirahat 5m</button>
+        <input type="number" class="custom-minutes" min="1" max="180" placeholder="Menit" aria-label="Durasi timer bebas">
+      </div>
+      <div class="timer-controls">
+        <button type="button" class="btn-toggle">Mulai</button>
+        <button type="button" class="btn-reset">Reset</button>
+      </div>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -10,3 +10,6 @@ git config --global user.email "dafiarifudin@gmail.com"
 git config --global user.name "Arial64"
 git init
 git add -A
+git add -A
+git commit -m """
+git add -A
