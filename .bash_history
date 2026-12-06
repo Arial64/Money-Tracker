@@ -20,3 +20,11 @@ git init
 git commit -m "firs commit (html structure"
 git init
 git commit -m "first commit (html structure)"
+git init
+git commit -m "first commit (HTML structure)"
+git branch -M main
+git remote add origin https://github.com/Arial64/Display-Desk.git
+git push -u origin main
+git add -A
+git commit -m "tes"
+git push
