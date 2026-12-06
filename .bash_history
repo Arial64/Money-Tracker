@@ -13,3 +13,10 @@ git add -A
 git add -A
 git commit -m """
 git add -A
+git add -A
+git commit "html structure"
+git init
+git init
+git commit -m "firs commit (html structure"
+git init
+git commit -m "first commit (html structure)"
